@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/mcp.json",
+  "mcpServers": {
+    "gsd": {
+      "command": "npx",
+      "args": ["-y", "gsd-mcp-server"],
+      "comment": "GSD (Get Shit Done) lifecycle framework — https://github.com/gsd-build/get-shit-done | npm: gsd-mcp-server. Runs out of the box, no prior install needed."
+    },
+    "notebooklm": {
+      "command": "notebooklm",
+      "args": ["mcp"],
+      "comment": "NotebookLM automation — https://github.com/teng-lin/notebooklm-py. Requires: `uv tool install \"notebooklm-py[browser]\"` then `notebooklm login` (see scripts/install-ai-tools.sh). The `notebooklm` CLI must be on PATH."
+    }
+  }
+}
